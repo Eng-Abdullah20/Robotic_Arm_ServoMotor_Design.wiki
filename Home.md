@@ -39,7 +39,9 @@ servo4.attach(2);
 servo5.attach(1);
   
 }
+
 In a Void loop, assign the defined new variables for the potentiometers to the connected pin using the function “Analogread” to read the change resistance once changed by the user. Then, using the function “map” assign the movement of the servo in degrees. Since all potentiometers are 10KΩ, 0Ω will be 0 degrees and 10KΩ will be 90 degrees.  Finally, using “write” function for each servo motor will move according to the value of the assigned variable of the potentiometer. 
+
 void loop()
 {
  valR1=analogRead(R1);
